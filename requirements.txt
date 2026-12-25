@@ -1,0 +1,11 @@
+streamlit>=1.40
+GEOparse>=2.0.4
+pandas
+numpy
+scipy
+scikit-learn
+plotly
+requests
+packaging
+matplotlib
+reportlab
